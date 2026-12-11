@@ -4,7 +4,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Issues without a real scenario or reproduction will be closed after 7 days.
+        Issues without a real scenario or reproduction will be closed. 
         One issue = one problem. Please do not paste AI-generated lists of findings.
   - type: textarea
     id: description
@@ -18,10 +18,10 @@ body:
     attributes:
       label: How did you find this?
       options:
-        - I tried the product on my local machine and saw it happen
-        - I used it on dev.eventyay.com or eventyay.com and saw it happen
-        - I read the code (no reproduction yet)
-        - An AI tool suggested it (I have not verified it)
+        - I tried on my local machine.
+        - I found it on dev.eventyay.com or eventyay.com.
+        - I read the code (no reproduction yet).
+        - An AI tool suggested it. 
     validations:
       required: true
   - type: input
@@ -47,9 +47,9 @@ body:
     id: impact
     attributes:
       label: Who is affected and how badly?
-      description: Optional. A real example helps. Does it lose data, block payment or registration, or is it cosmetic? How often could it happen?
+      description: A real example helps. Does it lose data, block payment or registration, or is it cosmetic? How often could it happen?
   - type: textarea
     id: acceptance
     attributes:
       label: Acceptance criteria
-      description: Optional. A short checklist of what should be true when this is fixed, for example "Organizer can save the form without an error". Maintainers can add or refine this later.
+      description: A short checklist of what should be true when this is fixed, for example "Organizer can save the form without an error". Maintainers can add or refine this later.
