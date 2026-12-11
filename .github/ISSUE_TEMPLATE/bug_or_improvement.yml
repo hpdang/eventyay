@@ -6,6 +6,13 @@ body:
       value: |
         Issues without a real scenario or reproduction will be closed after 7 days.
         One issue = one problem. Please do not paste AI-generated lists of findings.
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the issue
+      description: What is wrong, or what should be improved? Include any error message you saw.
+    validations:
+      required: true
   - type: dropdown
     id: how-found
     attributes:
@@ -28,30 +35,21 @@ body:
     id: steps
     attributes:
       label: Steps to reproduce
-      description: Numbered steps, plus a screenshot or short screencast. If you cannot reproduce it, say so.
+      description: Numbered steps. If you cannot reproduce it, say so.
     validations:
       required: true
   - type: textarea
-    id: expected-actual
+    id: screenshots
     attributes:
-      label: What did you expect, and what happened instead?
-    validations:
-      required: true
+      label: Screenshot or screencast
+      description: Drag and drop an image or short video here. If it is not visible in the UI (backend, logs), paste the error message or log lines instead.
   - type: textarea
     id: impact
     attributes:
       label: Who is affected and how badly?
-      description: Real example. Does it lose data, block payment or registration, or is it cosmetic? How often could it happen?
-    validations:
-      required: true
-  - type: checkboxes
-    id: checks
+      description: Optional. A real example helps. Does it lose data, block payment or registration, or is it cosmetic? How often could it happen?
+  - type: textarea
+    id: acceptance
     attributes:
-      label: Before submitting
-      options:
-        - label: I searched existing issues and this is not a duplicate
-          required: true
-        - label: This issue describes one problem only
-          required: true
-        - label: I have read AGENTS.md
-          required: true
+      label: Acceptance criteria
+      description: Optional. A short checklist of what should be true when this is fixed, for example "Organizer can save the form without an error". Maintainers can add or refine this later.
