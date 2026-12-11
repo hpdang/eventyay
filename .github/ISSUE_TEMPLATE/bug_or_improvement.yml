@@ -20,6 +20,7 @@ body:
       description: Please select the option that best describes how you found it.
       default: 0
       options:
+        - Select one
         - An AI tool suggested it
         - I read the code (no reproduction yet)
         - I tried it on my local machine
