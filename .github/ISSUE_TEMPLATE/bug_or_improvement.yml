@@ -52,4 +52,4 @@ body:
     id: acceptance
     attributes:
       label: Acceptance criteria
-      description: A short checklist of what should be true when this is fixed, for example "Organizer can save the form without an error". Maintainers can add or refine this later.
+      description: A short checklist of what should be true when this is fixed, for example "Organizer can save the form without an error".
