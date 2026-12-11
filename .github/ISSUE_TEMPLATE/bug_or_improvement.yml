@@ -1,0 +1,57 @@
+name: Bug report or improvement
+description: Report a problem you actually saw, or propose a concrete improvement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues without a real scenario or reproduction will be closed after 7 days.
+        One issue = one problem. Please do not paste AI-generated lists of findings.
+  - type: dropdown
+    id: how-found
+    attributes:
+      label: How did you find this?
+      options:
+        - I tried the product on my local machine and saw it happen
+        - I used it on dev.eventyay.com or eventyay.com and saw it happen
+        - I read the code (no reproduction yet)
+        - An AI tool suggested it (I have not verified it)
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where did it happen?
+      description: Link to the page or screen, or the local path or feature name, and your role (organizer, speaker, attendee, admin).
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps, plus a screenshot or short screencast. If you cannot reproduce it, say so.
+    validations:
+      required: true
+  - type: textarea
+    id: expected-actual
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Who is affected and how badly?
+      description: Real example. Does it lose data, block payment or registration, or is it cosmetic? How often could it happen?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and this is not a duplicate
+          required: true
+        - label: This issue describes one problem only
+          required: true
+        - label: I have read AGENTS.md
+          required: true
