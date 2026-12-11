@@ -17,11 +17,13 @@ body:
     id: how-found
     attributes:
       label: How did you find this?
+      description: Please select the option that best describes how you found it.
+      default: 0
       options:
-        - I tried on my local machine.
-        - I found it on dev.eventyay.com or eventyay.com.
-        - I read the code (no reproduction yet).
-        - An AI tool suggested it. 
+        - An AI tool suggested it
+        - I read the code (no reproduction yet)
+        - I tried it on my local machine
+        - I found it on dev.eventyay.com or eventyay.com
     validations:
       required: true
   - type: input
